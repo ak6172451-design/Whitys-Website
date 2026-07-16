@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Whitys Server - Ticket Support</title>
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+    body {
+        background: linear-gradient(135deg, #0a0a0a, #1a0033);
+        color: #fff;
+        padding: 20px;
+    }
+    .container {
+        max-width: 900px;
+        margin: auto;
+        background: rgba(20, 20, 20, 0.9);
+        border: 2px solid #8b5cf6;
+        border-radius: 15px;
+        padding: 30px;
+        box-shadow: 0 0 25px rgba(139, 92, 246, 0.4);
+    }
+    h1 {
+        text-align: center;
+        color: #a78bfa;
+        margin-bottom: 10px;
+        font-size: 2.2em;
+    }
+    h2 {
+        color: #c4b5fd;
+        border-left: 4px solid #8b5cf6;
+        padding-left: 10px;
+        margin: 25px 0 15px;
+    }
+    h3 {
+        color: #ddd6fe;
+        margin: 15px 0 8px;
+    }
+    .section {
+        background: rgba(139, 92, 246, 0.1);
+        padding: 15px;
+        border-radius: 10px;
+        margin-bottom: 20px;
+    }
+    ul { margin-left: 20px; }
+    li { margin: 8px 0; line-height: 1.6; }
+    .warning {
+        background: rgba(239, 68, 68, 0.2);
+        border-left: 4px solid #ef4444;
+        padding: 10px;
+        border-radius: 5px;
+    }
+    .ticket-type {
+        background: rgba(139, 92, 246, 0.15);
+        padding: 12px;
+        border-radius: 8px;
+        margin: 10px 0;
+    }
+    .footer {
+        text-align: center;
+        margin-top: 30px;
+        color: #a78bfa;
+        font-weight: bold;
+    }
+    .btn {
+        display: inline-block;
+        background: #8b5cf6;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 8px;
+        text-decoration: none;
+        margin-top: 10px;
+        transition: 0.3s;
+    }
+    .btn:hover { background: #7c3aed; box-shadow: 0 0 15px #8b5cf6; }
+</style>
+</head>
+<body>
+<div class="container">
+    <h1>📧 TICKET-SUPPORT RULES</h1>
+
+    <div class="section">
+        <h2>👮 STAFF REQUIREMENTS</h2>
+        <p><i>Read this before applying for staff via ticket</i></p>
+        <ul>
+            <li><b>Minimum Age: 12+</b> - You must be at least 12 years old</li>
+            <li><b>Server Development Skills</b> - You should know basic server management and development</li>
+            <li><b>Experience Required</b> - You must have been staff in another server before</li>
+            <li><b>Role Based on Experience:</b>
+                <ul>
+                    <li><b>Experienced Staff</b> = Get role based on your past experience</li>
+                    <li><b>First Time Staff</b> = You will start as <code>Helper</code> rank and get promoted later</li>
+                </ul>
+            </li>
+            <li><b>Stop Trouble Makers</b> - You must be able to stop people from causing trouble/spamming</li>
+            <li><b>Follow Rules</b> - You must follow all server rules properly</li>
+            <li><b>No Harassment</b> - Disturbing players is not allowed</li>
+            <li><b>No Power Abuse</b> - Misusing staff powers will lead to instant demotion + ban</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>🎫 HOW TO OPEN A TICKET</h2>
+        <ul>
+            <li>Click one of the 4 buttons below based on your issue</li>
+            <li>Staff will join your ticket shortly to assist you</li>
+            <li>Please explain your problem in detail for faster support</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>🎫 TICKET TYPES</h2>
+        
+        <div class="ticket-type">
+            <h3>1. 🎟️ GENERAL SUPPORT</h3>
+            <p>Get helped by staff for general issues</p>
+            <p><b>Use for:</b> Server problems, role issues, rule questions, reports, and any general help</p>
+        </div>
+
+        <div class="ticket-type">
+            <h3>2. 💎 PROMOTION</h3>
+            <p>Get your server or Channel promoted</p>
+            <p><b>Free and Paid Available</b></p>
+            <p><b>Use for:</b> Promoting your Discord server or YouTube channel</p>
+            <p><b>Note:</b> You must provide proof for promotion requests</p>
+        </div>
+
+        <div class="ticket-type">
+            <h3>3. 🌐 COLLABORATION</h3>
+            <p>Collaborate with us</p>
+            <p><b>Requirements for YouTube Collab:</b></p>
+            <ul>
+                <li><b>Subscribers: 100+</b></li>
+                <li><b>Views: 1k+ per video</b></li>
+                <li><b>User must be 5+ Invites</b></li>
+            </ul>
+            <div class="warning">
+                <b>⚠️ Warning:</b> Do not make fake tickets in the Collab section
+            </div>
+            <p>If you want to collaborate on YouTube, you can create a <code>Collab Ticket</code> 🎟️</p>
+            <p>We will reply as soon as possible. Thanking You !!!!</p>
+        </div>
+
+        <div class="ticket-type">
+            <h3>4. 🎮 VIDEO SUGGESTIONS</h3>
+            <p>Give us upcoming video suggestions</p>
+            <p><b>Use for:</b> Content ideas, video topics, and feedback</p>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>⚠️ GENERAL TICKET RULES</h2>
+        <ul>
+            <li><b>No fake tickets</b> - Only open tickets for real issues</li>
+            <li><b>Do not ping staff</b> - Staff will come to you. Do not spam @mentions</li>
+            <li><b>1 Issue = 1 Ticket</b> - Keep only one problem per ticket</li>
+            <li><b>Respect Staff</b> - No rude language or toxicity</li>
+            <li><b>Confirm before closing</b> - Make sure your issue is resolved before closing</li>
+            <li><b>No spamming</b> - Creating multiple tickets for the same issue will result in a ban</li>
+        </ul>
+        <p><b>Response Time:</b> Staff will respond as soon as possible. Please be patient 💙</p>
+    </div>
+
+    <div class="footer">
+        <p>Whitys Server</p>
+        <a href="https://discord.gg/amHahYefmu" class="btn" target="_blank">Join Discord</a>
+    </div>
+</div>
+</body>
+</html>
